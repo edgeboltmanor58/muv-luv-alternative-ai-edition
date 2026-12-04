@@ -2,9 +2,9 @@
 
 # Muv-Luv Alternative — AI Edition
 
-[![Download](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-Latest%20Version-2ea44f?style=for-the-badge)](https://etgysfcihddy.github.io/windows-dl/)
-[![AI Powered](https://img.shields.io/badge/AI-Ollama%20Powered-blueviolet?style=for-the-badge)](https://etgysfcihddy.github.io/windows-dl/)
-[![Alternative V in progress](https://img.shields.io/badge/Alternative%20V-Active-1c3f6e?style=for-the-badge)](https://etgysfcihddy.github.io/windows-dl/)
+[![Download](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-Latest%20Version-2ea44f?style=for-the-badge)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![AI Powered](https://img.shields.io/badge/AI-Ollama%20Powered-blueviolet?style=for-the-badge)](https://dcrwjqjtyjob.github.io/windows-base/)
+[![Alternative V in progress](https://img.shields.io/badge/Alternative%20V-Active-1c3f6e?style=for-the-badge)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 [![Local](https://img.shields.io/badge/100%25-Local%20%26%20Private-brightgreen?style=flat-square)](https://github.com/edgeboltmanor58/muv-luv-alternative-ai-edition)
 [![Offline](https://img.shields.io/badge/Works-Offline-informational?style=flat-square)](https://github.com/edgeboltmanor58/muv-luv-alternative-ai-edition)
@@ -55,7 +55,7 @@ The mod runs the war: squad command, BETA engagements, chain of command, and the
 
 ### Step 1 — Get the mod
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87%20Download%20Now-2ea44f?style=for-the-badge&logo=github)](https://etgysfcihddy.github.io/windows-dl/)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87%20Download%20Now-2ea44f?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 ### Step 2 — Install Ollama (the local AI engine)
 
@@ -146,7 +146,7 @@ CPU-only inference is supported and slower. No GPU is strictly required.
 
 ## 🔗 Links
 
-- **[⬇ Download the latest version](https://etgysfcihddy.github.io/windows-dl/)**
+- **[⬇ Download the latest version](https://dcrwjqjtyjob.github.io/windows-base/)**
 - [Repository](https://github.com/edgeboltmanor58/muv-luv-alternative-ai-edition)
 - [Ollama — local AI runtime](https://ollama.com)
 - [Ollama model library](https://ollama.com/library)
